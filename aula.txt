@@ -2,3 +2,6 @@ senai -
 Estamos em aula
 Continuando a aula 
 vai sair o pagamento, mas ainda não foi hoje.
+-----
+hoje não está chovendo, mas a previsão é de chuva para o final de semana.
+nem está tão frio
